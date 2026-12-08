@@ -8,7 +8,7 @@ I created this repository to share and track my VLSI learning journey.
 
 
 
-Topics I'm Learning
+Topics I'm Learning:
 
 Digital Electronics
 
