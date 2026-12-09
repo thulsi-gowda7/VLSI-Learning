@@ -25,6 +25,11 @@ VLSI Design
 Semiconductor Technology
 
 
+progress:
+
+Created my first GitHub repository using Git and CMD.
+
+
 
 I'll keep adding my notes and practice work as I learn new things.
 
